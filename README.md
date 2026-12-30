@@ -4,9 +4,9 @@
 
 I dont love software -- but I do believe software is the quickest medium to solve the most complex problems around us
 
-## What I'm Working On 
+## What I've worked on 
 
-- Actively Building "Searcharound AI" - Tool to build your own Mind-Maps Powered by Information of the Web and an LLM
+- "Searcharound AI" - Tool to build your own Mind-Maps Powered by Information of the Web and an LLM
 - Interpretability of code trained LLMs (Specializing in HPC Code) - pip install --upgrade cocoa --index-url https://git.ece.iastate.edu/api/v4/projects/6616/packages/pypi/simple (Under Active Development & Change)
 - Building "LLMYou" - A Portfolio enhanced with a 3D Assistant and an LLM + RAG Architectured Chatbot ( [Prototype launched](https://llm-you.vercel.app/), working on improvements and bug fixes in free time )
 
